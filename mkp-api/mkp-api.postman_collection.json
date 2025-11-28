@@ -1,0 +1,128 @@
+{
+  "info": {
+    "name": "MKP API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/users/create" },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Nicolas\",\n  \"email\": \"nicolas@example.com\"\n}"
+            }
+          }
+        },
+        {
+          "name": "List Users",
+          "request": {
+            "method": "POST",
+            "url": { "raw": "http://localhost:8080/users/list" }
+          }
+        },
+        {
+          "name": "Detail User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/users/detail" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": 1 }"
+            }
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/users/update" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": 1, \"name\": \"Updated Name\" }"
+            }
+          }
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/users/delete" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": 1 }"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "Create Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/product/create" },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Laptop\",\n  \"price\": 15000000\n}"
+            }
+          }
+        },
+        {
+          "name": "List Products",
+          "request": {
+            "method": "POST",
+            "url": { "raw": "http://localhost:8080/product/list" }
+          }
+        },
+        {
+          "name": "Detail Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/product/detail" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": \"<ObjectID>\" }"
+            }
+          }
+        },
+        {
+          "name": "Update Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/product/update" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": \"<ObjectID>\", \"price\": 20000000 }"
+            }
+          }
+        },
+        {
+          "name": "Delete Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/product/delete" },
+            "body": {
+              "mode": "raw",
+              "raw": "{ \"id\": \"<ObjectID>\" }"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

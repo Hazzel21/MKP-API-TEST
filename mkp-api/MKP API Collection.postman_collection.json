@@ -1,0 +1,203 @@
+{
+	"info": {
+		"_postman_id": "01234421-1c72-4def-a8ea-b05e3060b5c1",
+		"name": "MKP API Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50266777",
+		"_collection_link": "https://nicolasadriantara40-1979607.postman.co/workspace/Try~2a5b60ea-c93d-4db2-a776-67ec4b26cc3a/collection/50266777-01234421-1c72-4def-a8ea-b05e3060b5c1?action=share&source=collection_link&creator=50266777"
+	},
+	"item": [
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "Create User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Nicolas\",\n  \"email\": \"nicolas@example.com\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/users/create"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List Users",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/users/list"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Detail User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": 1 }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/users/detail"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": 1, \"name\": \"Updated Name\" }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/users/update"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete User",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": 1 }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/users/delete"
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Products",
+			"item": [
+				{
+					"name": "Create Product",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Laptop\",\n  \"price\": 15000000\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/product/create"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List Products",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/product/list"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Detail Product",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": \"<ObjectID>\" }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/product/detail"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Product",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": \"<ObjectID>\", \"price\": 20000000 }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/product/update"
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Product",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{ \"id\": \"<ObjectID>\" }"
+						},
+						"url": {
+							"raw": "http://localhost:8080/product/delete"
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
